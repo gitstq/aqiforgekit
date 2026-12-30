@@ -1,0 +1,11 @@
+{
+  "name": "AqiForgeKit",
+  "slug": "aqiforgekit",
+  "topic": "空气质量指数工具（中国 AQI HJ 633-2012 与美国 AQI、等级颜色健康建议、首要污染物、浓度反算、CLI）",
+  "stage": "待发布",
+  "progress": 100,
+  "tests_passed": 40,
+  "tests_total": 40,
+  "updated_at": "2026-12-30T13:51:22+08:00",
+  "note": "去重：web 搜索 GitHub 精确名 aqiforgekit 无同名仓库命中（仅 akiforge/forgekit 等近名）；已扫全部已有 status.json 及 PromptProof/BrailleForge/LogVeil/SpanCalc/PyDeadwood/FlakePeek/ISBNKit，无空气质量功能重复，保留原名；本地完成待发布：40/40 测试全过（含全新复制目录复跑）；三语 README + MIT；3 条 Angular 提交，无远程、未推送、未用令牌"
+}
